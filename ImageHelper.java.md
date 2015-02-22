@@ -12,4 +12,4 @@ Note: You will have to set your AWS credentials in `ImageUploader.java`.
 
 - [ ] Get the original, and transformed images from S3
 - [ ] Add a query helper method to retrieve all database entries in Images for a particular user
-- [ ] Add a deleteAll helper method to delete all the contents in the tables
+- [x] Add a deleteAll helper method to delete all the contents in the tables, and S3
