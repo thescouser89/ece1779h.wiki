@@ -6,6 +6,10 @@ ImageHelper help = new ImageHelper(3, "SanFrancisco.jpg");
 help.uploadImagesToS3AndSaveToDatabase();
 ```
 
+```java
+// To retrieve a particular image based on its key
+InputStream s = ImageHelper.getImage("TheBlackKeys");
+```
 Note: You will have to set your AWS credentials in `ImageUploader.java`.
 
 ## TODO
