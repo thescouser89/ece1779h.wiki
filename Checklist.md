@@ -1,7 +1,7 @@
 # User UI
 
 - [x] Upload a new image
-- [ ] Pre-compute transformations and upload it on S3
+- [x] Pre-compute transformations and upload it on S3
 - [x] View a page with thumbnails of all their images
 - [x] View a specific image and all its transformed versions
 
