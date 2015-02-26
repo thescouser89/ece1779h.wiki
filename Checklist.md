@@ -28,3 +28,9 @@
 - [ ] Use load generator to generate network traffic
 - [ ] Password protect the functionality of the manager UI
 - [ ] Store the user and password of manager UI as parameters in `web.xml`
+
+# Send to TA
+- [ ] Description of the general architecture of your application
+- [ ] Instructions for starting the application, including details on any AMI(s)
+- [ ] Any required credentials
+- [ ] Anything else that is needed to understand your code and how it works
